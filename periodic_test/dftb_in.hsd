@@ -1,0 +1,21 @@
+Geometry = vaspFormat {
+  <<< "POSCAR"
+}
+
+Hamiltonian = xTB {
+  Method = "GFN2-xTB"
+  kPointsAndWeights = SuperCellFolding {
+    1 0 0
+    0 1 0
+    0 0 1
+    0.0 0.0 0.0
+  }
+}
+
+Options {
+  WriteResultsTag = Yes
+}
+
+ParserOptions {
+  ParserVersion = 10
+}
